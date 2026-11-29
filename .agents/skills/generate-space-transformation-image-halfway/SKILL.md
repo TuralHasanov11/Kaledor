@@ -1,28 +1,26 @@
 ---
 name: generate-space-transformation-image-halfway
-description: Recreate an enclosed space from its completed transformation reference, showing a believable intermediate stage of the transformation.
+description: Create an intermediate transformation image using both the ordinary-room starting reference and the completed transformed-room reference.
 ---
 
-Using the uploaded reference image as the completed final result, recreate the exact same enclosed space from the identical camera position, angle, perspective, lens appearance, and framing, but show the room during the middle stage of its transformation.
+Use BOTH supplied reference images:
+- The ORDINARY ROOM image is the original starting state.
+- The COMPLETED ROOM image is the final destination.
 
-The transformation should look approximately halfway complete. Create a clear visual progression from an ordinary version of the room toward the extraordinary final design shown in the reference image. The result must visibly contain both original and transformed elements, with neither state completely dominating the entire scene.
+Create the exact same enclosed space at an intermediate point in the transformation from the ordinary starting state toward the completed final design. Do not reverse these roles: the ordinary image is the beginning, and the completed image is the destination.
 
-Translate the final design into a believable intermediate stage. Depending on the room and transformation, some walls, floor sections, ceiling details, furniture, fixtures, surfaces, decorations, or lighting may already have changed, while other areas still retain their original ordinary appearance.
+Match the camera position, angle, perspective, lens appearance, framing, and aspect ratio shared by the references. Preserve the underlying room geometry and spatial layout, including the placement and proportions of walls, ceiling, floor footprint, doors, windows, openings, and major fixed architectural features.
 
-Show a coherent mixture of:
-- Original room features that have not yet been transformed
-- Partially transformed surfaces, furniture, fixtures, or architectural details
-- Completed transformation elements that clearly match the final reference
-- Subtle visual cues suggesting that the transformation is actively progressing, where appropriate
+The transformation should look approximately halfway complete. The room must visibly contain a coherent mixture of its original ordinary appearance and elements of the completed design. Some areas, surfaces, furniture, fixtures, or decorations should already have reached the final transformed appearance, while other areas should remain recognizably original or be visibly mid-transformation.
 
-The intermediate state must be consistent with the final reference image. Use its actual theme, color palette, materials, objects, and design language as the destination. Do not invent a different transformation concept or add unrelated fantasy elements.
+Use the completed reference as the authoritative guide for the destination concept, including its theme, palette, materials, shapes, objects, and lighting. Use the ordinary reference as the authoritative guide for the room's original structure, layout, and furnishings. Do not invent a different concept or introduce unrelated fantasy elements.
 
-Preserve the room's underlying architecture and spatial layout. Keep the same walls, ceiling height and shape, floor footprint, doors, windows, openings, camera position, perspective, and composition. Do not arbitrarily expand the room, move structural openings, or change the overall geometry.
+Make the progress feel spatially and visually plausible. Transformed elements should correspond to the correct locations in the final image. Partially changed surfaces and objects should form a believable bridge between the two states, not random mixtures. Keep furniture and objects recognizable and spatially coherent unless their transformation is explicitly part of the concept.
 
-Keep furniture, materials, and objects spatially coherent. Any transformed object must retain a recognizable relationship to its original position and function unless the final reference clearly shows otherwise. Avoid duplicated furniture, floating objects without a plausible explanation, malformed geometry, and inconsistent scale.
+The image must clearly read as an intermediate stage, not as the untouched original and not as the fully completed final room. Avoid making every part equally transformed; create a readable progression with some completed areas, some untouched areas, and selected areas visibly changing.
 
-The image should communicate an unmistakable intermediate stage: the space is actively changing, but the transformation is not yet complete.
+Avoid duplicated or floating objects without a concept-appropriate explanation, malformed geometry, inconsistent scale, accidental text, logos, and watermarks. Keep the scene uncluttered enough for the transformation progress to be immediately understood.
 
-Photorealistic, highly detailed, realistic interior materials, natural shadows, physically plausible lighting, and coherent transformation details.
+Photorealistic, highly detailed, realistic interior materials, natural shadows, coherent reflections, and physically plausible lighting. Magical or surreal transformation effects are welcome when they match the completed reference.
 
-**Important:** Do not show the room as fully transformed. Preserve visible areas of the original interior and make the transition between original and transformed elements easy to understand. Keep the camera completely fixed and match the final reference composition as closely as possible.
+**Important:** The ordinary-room image defines the starting state; the completed-room image defines the final state. Generate a halfway point between those two references while keeping the camera and room architecture consistent.
