@@ -11,7 +11,10 @@ Refer to our [business-overview.md](..\..\..\docs\business-overview.md) for more
 Example summary:
 
 ```
-Follow Planeterry for more adventures:
+
+<some summary text here>
+
+Follow Kaledor for more adventures:
 YouTube: https://www.youtube.com/@Kaledorm
 Instagram: https://www.instagram.com/kaledorm/
 ```
