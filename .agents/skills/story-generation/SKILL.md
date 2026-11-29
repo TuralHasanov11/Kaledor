@@ -27,3 +27,9 @@ I recommend generating scripts with approximately 60–75 spoken words for a 30-
 Refer to our [business-overview.md](..\..\..\docs\business-overview.md), [channel-positioning.md](..\..\..\docs\channel-positioning.md), [character bible files](..\..\..\docs\characters) and [world building images](..\..\..\docs\world-building) for more insights.
 
 Store the results under  [/docs/episodes/episode{xxx}](..\..\..\docs\episodes\episode{xxx}) folder as scenes.md file, but ask me the number first. I would either tell you  create a new episode or update the existing episode.
+
+Example story:
+
+```
+
+```
