@@ -10,12 +10,11 @@ Create a visually satisfying, surreal ASMR-style cutting video for Kaledor. The 
 
 ## Inputs and reference handling
 - Treat the user-provided image as the primary visual reference for the object/material.
-- Use the existing OpenArt knife asset as the only cutting tool. Do not redesign, replace, duplicate, or change its identity.
+- Use the existing knife object as the only cutting tool. Do not redesign, replace, duplicate, or change its identity.
 - Preserve the supplied subject's recognizable shape, colors, surface details, proportions, and distinctive features unless a transformation is necessary for the cut.
 - Infer the material's plausible or intentionally surreal texture from the image. Do not assume it is food, fruit, glass, slime, or any other material without visual evidence.
 - If the supplied image is ambiguous, favor its visible appearance and avoid inventing unrelated details.
 
-## Main generation prompt
 Create a premium, photorealistic, visually mesmerizing ASMR cutting scene featuring the exact object/material shown in the supplied reference image. A single realistic knife, matching the existing OpenArt knife asset, enters the composition and slowly, smoothly cuts through the subject.
 
 Make the cutting action the unmistakable focus:
