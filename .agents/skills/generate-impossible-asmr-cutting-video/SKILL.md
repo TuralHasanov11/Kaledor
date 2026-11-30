@@ -5,8 +5,7 @@ description: Generate a satisfying, surreal ASMR cutting video in OpenArt using 
 
 # Generate Impossible ASMR Cutting Video
 
-## Purpose
-Create a visually satisfying, surreal ASMR-style cutting video for Kaledor. The user supplies an image of the object or material to be cut. Use the knife object already created in OpenArt as the cutting tool.
+Create a premium, photorealistic, visually mesmerizing ASMR cutting scene featuring the exact object/material shown in the supplied reference image. A single realistic knife, matching the existing OpenArt knife asset, enters the composition and slowly, smoothly cuts through the subject.
 
 ## Inputs and reference handling
 - Treat the user-provided image as the primary visual reference for the object/material.
@@ -15,8 +14,7 @@ Create a visually satisfying, surreal ASMR-style cutting video for Kaledor. The 
 - Infer the material's plausible or intentionally surreal texture from the image. Do not assume it is food, fruit, glass, slime, or any other material without visual evidence.
 - If the supplied image is ambiguous, favor its visible appearance and avoid inventing unrelated details.
 
-Create a premium, photorealistic, visually mesmerizing ASMR cutting scene featuring the exact object/material shown in the supplied reference image. A single realistic knife, matching the existing OpenArt knife asset, enters the composition and slowly, smoothly cuts through the subject.
-
+## Action
 Make the cutting action the unmistakable focus:
 1. Begin with a brief, clean hero view of the intact subject, clearly showing its material and surface.
 2. Bring the knife into frame naturally, with controlled, deliberate movement.
@@ -37,7 +35,6 @@ Make the cutting action the unmistakable focus:
 
 ## ASMR sound direction
 If the generation mode supports native audio, use close, dry, detailed foley synchronized precisely with the blade contact and material separation. Choose sounds that fit the material shown (for example, a crisp slice, soft squish, brittle crack, delicate crunch, or smooth scrape). Keep the sound intimate and satisfying, with minimal room ambience. No dialogue, narration, music, or unrelated sound effects.
-If native audio is not supported, prioritize the visual action and do not imply that audio has been generated.
 
 ## Output preferences
 - Compose for a vertical 9:16 short-form video when the tool allows aspect-ratio selection.
