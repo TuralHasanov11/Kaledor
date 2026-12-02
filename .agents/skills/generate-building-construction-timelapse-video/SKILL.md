@@ -1,35 +1,42 @@
 ---
 name: generate-building-construction-timelapse-video
-description: Write a concise plain-text prompt for a photorealistic 15-second building construction timelapse using the original and completed building images.
+description: Generate a concise, ready-to-use plain-text prompt for a 15-second photorealistic building construction timelapse from unfinished and completed building reference images.
 ---
 
-## Purpose
+## Objective
 
-Create a short, effective video-generation prompt for OpenArt or a similar image-to-video model. The user supplies two images:
+Use the two supplied images to write the actual video-generation prompt that the user will paste into OpenArt or another image-to-video model.
 
-1. First frame: the original unfinished building.
-2. Final frame: the same building in its completed design.
+- Image 1 is the first frame: the original unfinished building.
+- Image 2 is the final frame: the same building after completion.
 
-The video must show a believable construction process connecting these exact visual endpoints.
+The video must show a believable, satisfying construction timelapse connecting these two exact visual states.
 
-## Instructions
+## Analyze the references
 
-Study both images before writing the prompt. Identify the building's current construction stage, the visible work still required, and the final design.
+Before writing the prompt, inspect both images and determine:
+- The building's current construction stage and what work remains.
+- The visible architectural details and materials in the completed design.
+- Which construction activities can plausibly transform the first image into the second.
 
-Write ONE concise prompt in plain text, ready to paste into a video-generation model. Do not use Markdown, headings, bullet points, numbering, quotation marks, or explanations. Aim for approximately 100–150 words, prioritizing clear instructions over unnecessary detail.
+Adapt the construction sequence to the images. Do not force foundation-to-roof construction if the structure is already advanced. Do not invent features that are absent from the final image.
 
-The prompt must communicate:
+## Generate the OpenArt prompt
 
-- A photorealistic, satisfying 15-second construction timelapse.
-- A logical progression adapted to the actual starting stage, with several visible, purposeful actions. For example: workers prepare the site, use appropriate equipment and scaffolding, install windows and façade materials, fit railings and exterior details, finish visible surfaces, clear construction debris, and remove temporary equipment. Include only actions that make sense for the supplied images.
-- Realistic workers, tools, machinery, material handling, and construction order. Avoid a single repetitive action or workers moving without purpose.
-- The same building throughout: preserve its footprint, floor count, proportions, structural geometry, and position. The final appearance must match the second image.
-- A fixed camera and stable surroundings, perspective, framing, and lighting.
-- Smooth accelerated movement, with no magical morphing, sudden popping, flickering, warped geometry, or unexplained changes.
-- A clear final reveal that holds on the completed building and matches the final reference.
+Write one concise prompt of approximately 100–150 words. Make it specific to the supplied images, not a generic construction prompt.
 
-Do not force foundation-to-roof construction if the building is already structurally advanced. Do not invent major architectural features absent from the final image. Keep the prompt compact; remove repetition and low-priority adjectives.
+The prompt must describe a 15-second photorealistic construction timelapse with several distinct, purposeful actions in a logical sequence. Depending on what the images require, show workers preparing the site, carrying and installing materials, working on the façade, fitting windows, doors or railings, completing exterior details, cleaning the site, and removing scaffolding or equipment. Select actions that visibly contribute to the transformation; do not reduce the activity to one repetitive task.
 
-## Output
+Include these essential constraints:
+- Preserve the same building, footprint, floor count, proportions, structural geometry, and position throughout.
+- Make the final building match Image 2 as closely as possible.
+- Keep the camera locked, with stable framing, perspective, surroundings, and lighting.
+- Show realistic workers, equipment, tools, material handling, and accelerated construction movement.
+- Avoid magical morphing, sudden popping, flickering, warped geometry, duplicated objects, and unexplained scene changes.
+- End with a clear, steady reveal of the completed building.
 
-Return only the finished plain-text video prompt.
+Prioritize the most important visual instructions. Remove repetition, lengthy explanations, and decorative wording so the prompt remains compatible with video models that have strict prompt-length limits.
+
+## Output format
+
+Return only the actual OpenArt prompt as a single plain-text paragraph. Do not include a title, Markdown formatting, bullets, quotation marks, word count, analysis, or explanations.
