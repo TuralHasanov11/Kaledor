@@ -1,8 +1,7 @@
 ---
-name: generate-building-completion-image-from-style-reference
+name: kaledor-building-completion-image-from-style-reference
 description: Generate a photorealistic completed version of an unfinished building by preserving its structure and applying the architectural style of a separate example building image.
 ---
-
 ## Inputs
 
 Use exactly two uploaded reference images, in this order:
@@ -83,6 +82,7 @@ Match the original scene's lighting direction and general time of day unless a s
 Photorealistic architectural photography, high detail, realistic construction materials, accurate perspective, natural lighting, physically plausible shadows and reflections, professional architectural visualization that looks like a real photograph.
 
 Avoid:
+
 - Cartoon, illustration, miniature, toy-like, or obviously CGI appearance.
 - Excessive gloss, artificial saturation, or fantasy styling unless the style reference genuinely calls for it.
 - Warped or melted building geometry.

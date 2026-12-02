@@ -1,6 +1,0 @@
----
-name: generate-building-construction-timelapse-video
-description: Ready-to-use OpenArt prompt for a photorealistic 15-second building construction timelapse using the supplied first and final frames.
----
-
-Create a photorealistic 15-second construction timelapse, starting exactly from the unfinished building in the first frame and progressively reaching the completed building in the final frame. Show a coordinated construction crew performing several distinct, purposeful tasks: preparing the work area, carrying and installing building materials, completing the façade, fitting windows and railings, finishing exterior details, cleaning the site, and removing scaffolding and equipment. Adapt the work to the building's actual construction stage and the final design. Keep workers, tools, machinery, and material handling realistic. Preserve the building's original footprint, floor count, proportions, and structural geometry. Use one fixed camera with unchanged framing, perspective, and surroundings. Make construction progress smooth and continuous, with no magical morphing, flickering, warped structures, or sudden popping. End with a steady reveal matching the final reference image.

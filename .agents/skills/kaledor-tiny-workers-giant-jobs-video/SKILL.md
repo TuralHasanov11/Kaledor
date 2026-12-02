@@ -1,8 +1,7 @@
 ---
-name: generate-tiny-workers-giant-jobs-video
+name: kaledor-tiny-workers-giant-jobs-video
 description: Generate a concise OpenArt video prompt showing miniature workers constructing, installing, repairing, or transforming something on or inside an enormous object using uploaded visual references.
 ---
-
 # Tiny Workers, Giant Jobs — OpenArt Video Prompt
 
 Create one production-ready OpenArt video prompt for a satisfying, photorealistic miniature-construction scene.
@@ -10,6 +9,7 @@ Create one production-ready OpenArt video prompt for a satisfying, photorealisti
 ## Reference images
 
 The user may upload:
+
 - One or more images of the giant object, destination, structure, or materials involved in the job. Treat these as visual references to combine into one coherent scene. For example, a swimming-pool reference and a strawberry reference mean a miniature crew is building the pool inside a giant strawberry.
 - A character reference representing the miniature-worker character design. This is a reusable character identity, not a fixed group portrait and not a requirement to reproduce the exact number of figures shown.
 
@@ -26,6 +26,7 @@ Give workers complementary, visible activities where appropriate: measuring, car
 Build the scene around an immediately understandable visual idea: tiny workers performing a substantial job on, inside, or around an enormous everyday object. Make the scale contrast unmistakable through giant surface details, tools, materials, and environmental features.
 
 Show a clear, satisfying sequence within one continuous shot:
+
 1. Establish the giant object and miniature crew quickly.
 2. Show coordinated, purposeful construction activity with visible tool-to-material interaction.
 3. Show tangible progress or a pleasing result by the end.
@@ -45,6 +46,7 @@ Maintain consistent object geometry, worker scale, character appearance, tool de
 ## Output requirements
 
 Return:
+
 1. A short concept label.
 2. One polished, ready-to-paste OpenArt video prompt.
 
