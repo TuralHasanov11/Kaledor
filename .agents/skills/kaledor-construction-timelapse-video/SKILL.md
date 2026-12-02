@@ -1,8 +1,7 @@
 ---
-name: generate-construction-timelapse-video
+name: kaledor-construction-timelapse-video
 description: Create a realistic construction timelapse video from a series of images or a video.
 ---
-## Part main - 6s
 
 Create an ultra-realistic construction timelapse video using the provided images or video as visual references.
 
@@ -16,11 +15,9 @@ Use realistic physics, believable material movement, accurate construction detai
 
 The animation should be fluid, visually coherent, and free from flickering, sudden jumps, distorted objects, disappearing elements, or unnatural movements.
 
-**Visual style:** Photorealistic, cinematic, highly detailed, professional construction documentary timelapse.
+Visual style: Photorealistic, cinematic, highly detailed, professional construction documentary timelapse.
 
-**Objective:** Create a satisfying, seamless, and visually impressive transformation that makes the entire process feel authentic and believable.
-
-## Part sunset - 4s
+Objective: Create a satisfying, seamless, and visually impressive transformation that makes the entire process feel authentic and believable.
 
 Once the street construction is completely finished, transition into a beautiful, realistic sunset timelapse.
 
@@ -30,4 +27,4 @@ Show the sun gradually moving toward the horizon, with realistic changes in sky 
 
 As the sunset progresses, allow the surrounding buildings and completed street to become illuminated by the warm evening light. Create a visually stunning yet realistic atmosphere.
 
-**Important:** Do not begin the sunset transition until the street is fully constructed. During the sunset phase, do not modify or transform any buildings, roads, sidewalks, or other physical structures. Only the time of day, sky, lighting, and shadows should change.
+Important: Do not begin the sunset transition until the street is fully constructed. During the sunset phase, do not modify or transform any buildings, roads, sidewalks, or other physical structures. Only the time of day, sky, lighting, and shadows should change.

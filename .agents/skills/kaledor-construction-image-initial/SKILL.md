@@ -1,5 +1,5 @@
 ---
-name: generate-construction-image-initial
+name: kaledor-construction-image-initial
 description: Create an image from the same camera angle of this street before it was constructued. The lot should be emoty and it should look like a realistic and accurate construction site.
 ---
 
@@ -13,4 +13,4 @@ Preserve the exact surrounding buildings, landscape, background structures, and 
 
 Photorealistic, highly detailed, natural lighting, realistic textures, and authentic construction-site appearance.
 
-**Important:** Keep the camera completely fixed. The final image must match the reference image's composition and perspective as closely as possible.
+Important: Keep the camera completely fixed. The final image must match the reference image's composition and perspective as closely as possible.
